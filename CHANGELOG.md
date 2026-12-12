@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [4.12.8] - 2026-12-11
+
+### Changed
+- **CI**: bump `Vampire/setup-wsl` from 7.0.0 to 7.2.0 (#29, dependabot).
+
 ## [4.12.7] - 2026-10-10
 
 ### Changed
